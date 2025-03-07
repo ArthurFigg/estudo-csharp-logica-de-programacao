@@ -1,0 +1,14 @@
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\bin\Debug\net9.0\c#tp2_tasks.exe
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\bin\Debug\net9.0\c#tp2_tasks.deps.json
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\bin\Debug\net9.0\c#tp2_tasks.runtimeconfig.json
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\bin\Debug\net9.0\c#tp2_tasks.dll
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\bin\Debug\net9.0\c#tp2_tasks.pdb
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\obj\Debug\net9.0\c#tp2_tasks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\obj\Debug\net9.0\c#tp2_tasks.AssemblyInfoInputs.cache
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\obj\Debug\net9.0\c#tp2_tasks.AssemblyInfo.cs
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\obj\Debug\net9.0\c#tp2_tasks.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\obj\Debug\net9.0\c#tp2_tasks.dll
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\obj\Debug\net9.0\refint\c#tp2_tasks.dll
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\obj\Debug\net9.0\c#tp2_tasks.pdb
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\obj\Debug\net9.0\c#tp2_tasks.genruntimeconfig.cache
+C:\Users\Asus\Documents\c#tp2_tasks\c#tp2_tasks\obj\Debug\net9.0\ref\c#tp2_tasks.dll
